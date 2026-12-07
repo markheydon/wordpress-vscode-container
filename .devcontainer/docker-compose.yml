@@ -1,6 +1,6 @@
 services:
   db:
-    image: docker.io/library/mariadb:13.0
+    image: docker.io/library/mariadb:13.1
     restart: unless-stopped
     networks:
       - devnet
